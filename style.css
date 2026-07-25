@@ -1,10 +1,16 @@
 body{
     background-color: aqua;
     color:white;
-    font-family: "Bai Jamjuree";san-serif
+    font-family: "Bai Jamjuree", san-serif;
     display: flex;
-    justify-content:center;
+    justify-content: center;
     aliugn-item: center;
     height: 700px; 
     margin: 0;
+}
+
+button {
+    background-color: #64A712;
+    color: white;
+    font-family: "Bai Jamjuree", san-serif;
 }
